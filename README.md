@@ -11,6 +11,4 @@ Construyo aplicaciones web con React, Next.js, TypeScript, Python y FastAPI.
 - [BarberDeck](https://www.barberdeck.com/): automatización para barberías con IA
 - [Nakawé](https://nakawe.vercel.app): comercio electrónico de artesanías
 
-## English
 
-Full Stack and Frontend developer based in Morelia, Mexico. Open to remote work.
